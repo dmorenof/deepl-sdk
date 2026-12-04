@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs;
 
-final class DocumentKey extends \Dmorenof\SdkRuntime\DTO
+final class DocumentKey extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'document_key',

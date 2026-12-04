@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\SpokenTerms;
 
-final class Entries extends \Dmorenof\SdkRuntime\DTO
+final class Entries extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Newline-separated list of terms.

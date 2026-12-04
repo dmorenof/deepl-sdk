@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\GetParams\V2\Admin\Analytics;
 
-final class CustomTags extends \Dmorenof\SdkRuntime\DTO
+final class CustomTags extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_date',

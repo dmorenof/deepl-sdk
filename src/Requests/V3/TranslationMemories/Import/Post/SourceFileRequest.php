@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Requests\V3\TranslationMemories\Import\Post;
 
-final class SourceFileRequest extends \Dmorenof\SdkRuntime\DTO
+final class SourceFileRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content_length',

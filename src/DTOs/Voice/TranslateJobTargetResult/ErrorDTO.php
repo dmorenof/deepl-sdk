@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\Voice\TranslateJobTargetResult;
 /**
  * Details about the processing failure. Only present when `status` is `failed`.
  */
-final class ErrorDTO extends \Dmorenof\SdkRuntime\DTO
+final class ErrorDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

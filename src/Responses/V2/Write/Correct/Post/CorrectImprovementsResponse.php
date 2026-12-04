@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Responses\V2\Write\Correct\Post;
 
-final class CorrectImprovementsResponse extends \Dmorenof\SdkRuntime\DTO
+final class CorrectImprovementsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The language detected in the source text.

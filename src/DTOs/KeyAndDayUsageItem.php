@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs;
 /**
  * Usage statistics for a specific API key and optionally a specific date.
  */
-final class KeyAndDayUsageItem extends \Dmorenof\SdkRuntime\DTO
+final class KeyAndDayUsageItem extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Masked API key identifier.

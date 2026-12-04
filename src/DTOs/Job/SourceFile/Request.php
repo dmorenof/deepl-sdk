@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\Job\SourceFile;
 /**
  * Metadata about the source audio file to be uploaded.
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content_length',

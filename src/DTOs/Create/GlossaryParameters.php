@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\Create;
 
-final class GlossaryParameters extends \Dmorenof\SdkRuntime\DTO
+final class GlossaryParameters extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'entries',

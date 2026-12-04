@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\ConfiguredRules;
 
-final class AndGrammarDTO extends \Dmorenof\SdkRuntime\DTO
+final class AndGrammarDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'accents_in_verbs_conjugated_like_french_word_céder' => 'accents_in_verbs_conjugated_like_french_word_ceder',

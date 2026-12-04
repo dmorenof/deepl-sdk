@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\TranslationMemory\Job;
 /**
  * The file declared when the import job was created. Omitted for export jobs.
  */
-final class SourceFileDTO extends \Dmorenof\SdkRuntime\DTO
+final class SourceFileDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The size in bytes declared for the uploaded file.

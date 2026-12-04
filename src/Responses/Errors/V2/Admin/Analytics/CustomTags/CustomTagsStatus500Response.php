@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Responses\Errors\V2\Admin\Analytics\CustomTags;
 
-final class CustomTagsStatus500Response extends \Dmorenof\SdkRuntime\OneOf
+final class CustomTagsStatus500Response extends \SDKGenerator\Runtime\OneOf
 {
     protected const array TYPES = [\DeepLSDK\DTOs\ErrorResponse::class, \DeepLSDK\DTOs\InfrastructureErrorResponse::class];
     protected const array SELECTOR = [

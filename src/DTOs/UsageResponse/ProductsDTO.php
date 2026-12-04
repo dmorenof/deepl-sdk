@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\UsageResponse;
 
-final class ProductsDTO extends \Dmorenof\SdkRuntime\DTO
+final class ProductsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Total units used for this product in the current period.

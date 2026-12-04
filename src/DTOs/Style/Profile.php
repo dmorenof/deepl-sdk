@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\Style;
 
-final class Profile extends \Dmorenof\SdkRuntime\DTO
+final class Profile extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'creation_time',

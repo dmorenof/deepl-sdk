@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\Voice\TranslateJobParameters;
 /**
  * Processing parameters as applied to the voice translation job.
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Language of the source audio.

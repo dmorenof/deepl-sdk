@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\Create\TranslationMemoryExport;
 
-final class ParametersDTO extends \Dmorenof\SdkRuntime\DTO
+final class ParametersDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A unique ID assigned to a translation memory.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Requests\V3\StyleProfiles\ByStyleProfileId;
 
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A new description for the style profile. At most 1000 characters. Send an empty string

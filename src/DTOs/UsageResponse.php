@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs;
 
-final class UsageResponse extends \Dmorenof\SdkRuntime\DTO
+final class UsageResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Only present for API Pro users. Total characters used by this API key in the current period.

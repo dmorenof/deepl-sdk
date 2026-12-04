@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\Create;
 /**
  * A reference to a translation memory export job.
  */
-final class TranslationMemoryExport extends \Dmorenof\SdkRuntime\DTO
+final class TranslationMemoryExport extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'job_id',

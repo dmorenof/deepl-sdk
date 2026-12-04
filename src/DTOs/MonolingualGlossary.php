@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs;
 /**
  * Example: {"glossary_id":"def3a26b-3e84-45b3-84ae-0c0aaf3525f7","ready":true,"name":"My Glossary","source_lang":"en","target_lang":"de","creation_time":"2021-08-03T14:16:18.329Z","entry_count":1}
  */
-final class MonolingualGlossary extends \Dmorenof\SdkRuntime\DTO
+final class MonolingualGlossary extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The creation time of the glossary in the ISO 8601-1:2019 format (e.g.: `2021-08-03T14:16:18.329Z`).

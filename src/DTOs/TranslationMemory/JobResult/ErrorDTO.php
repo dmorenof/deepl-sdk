@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\TranslationMemory\JobResult;
 /**
  * Why the job failed. Present only when `status` is `failed`.
  */
-final class ErrorDTO extends \Dmorenof\SdkRuntime\DTO
+final class ErrorDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A description of the failure.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Requests\V3\StyleRules\ByStyleId\CustomInstructions\ByInstructionId;
 
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'label',

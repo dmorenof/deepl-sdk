@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\ConfiguredRules;
 
-final class AndToneDTO extends \Dmorenof\SdkRuntime\DTO
+final class AndToneDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Formatting options for Abbreviations

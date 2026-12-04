@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\ConfiguredRules;
 
-final class PunctuationDTO extends \Dmorenof\SdkRuntime\DTO
+final class PunctuationDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Formatting options for Abbreviations

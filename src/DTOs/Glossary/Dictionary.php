@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\Glossary;
 /**
  * A dictionary contained in a multilingual glossary. Each dictionary contains the mapping of source terms to target language terms.
  */
-final class Dictionary extends \Dmorenof\SdkRuntime\DTO
+final class Dictionary extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'entry_count',

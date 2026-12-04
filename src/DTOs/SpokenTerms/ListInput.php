@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\SpokenTerms;
 
-final class ListInput extends \Dmorenof\SdkRuntime\DTO
+final class ListInput extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'entries',

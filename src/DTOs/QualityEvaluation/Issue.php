@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\QualityEvaluation;
 
-final class Issue extends \Dmorenof\SdkRuntime\DTO
+final class Issue extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'explanation',
@@ -49,9 +49,9 @@ final class Issue extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'explanation' => is_string($value) ? $this->explanation = $value : parent::assignMember($name, $value),
             'severity' => is_string($value) ? $this->severity = \DeepLSDK\Enums\QualityEvaluation\Issue\SeverityEnum::from($value) : parent::assignMember($name, $value),
-            'source_spans' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->source_spans = new \DeepLSDK\Collections\QualityEvaluation\AppliedGlossaryTermPair\RangesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \DeepLSDK\DTOs\QualityEvaluation\Span::class)) : parent::assignMember($name, $value),
+            'source_spans' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->source_spans = new \DeepLSDK\Collections\QualityEvaluation\AppliedGlossaryTermPair\RangesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \DeepLSDK\DTOs\QualityEvaluation\Span::class)) : parent::assignMember($name, $value),
             'sub_type' => is_string($value) ? $this->sub_type = \DeepLSDK\Enums\QualityEvaluation\Issue\SubTypeEnum::from($value) : parent::assignMember($name, $value),
-            'target_spans' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->target_spans = new \DeepLSDK\Collections\QualityEvaluation\AppliedGlossaryTermPair\RangesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \DeepLSDK\DTOs\QualityEvaluation\Span::class)) : parent::assignMember($name, $value),
+            'target_spans' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->target_spans = new \DeepLSDK\Collections\QualityEvaluation\AppliedGlossaryTermPair\RangesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \DeepLSDK\DTOs\QualityEvaluation\Span::class)) : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = \DeepLSDK\Enums\QualityEvaluation\Issue\TypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

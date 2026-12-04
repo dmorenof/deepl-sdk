@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\QualityEvaluation;
 
-final class ApiError extends \Dmorenof\SdkRuntime\DTO
+final class ApiError extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

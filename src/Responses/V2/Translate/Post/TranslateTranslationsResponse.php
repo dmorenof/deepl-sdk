@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Responses\V2\Translate\Post;
 
-final class TranslateTranslationsResponse extends \Dmorenof\SdkRuntime\DTO
+final class TranslateTranslationsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Number of characters counted by DeepL for billing purposes. Only present if the show_billed_characters parameter is set to true.

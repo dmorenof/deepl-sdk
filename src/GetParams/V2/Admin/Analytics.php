@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\GetParams\V2\Admin;
 
-final class Analytics extends \Dmorenof\SdkRuntime\DTO
+final class Analytics extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_date',

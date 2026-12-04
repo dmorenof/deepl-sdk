@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Requests\V3\TranslationMemories\Import\Post;
 
-final class ImportParametersRequest extends \Dmorenof\SdkRuntime\DTO
+final class ImportParametersRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The name to give the new translation memory. If you omit this, the translation memory

@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\QualityEvaluation;
 /**
  * Done
  */
-final class Done extends \Dmorenof\SdkRuntime\DTO
+final class Done extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'job_id',
@@ -32,7 +32,7 @@ final class Done extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'job_id' => is_string($value) ? $this->job_id = $value : parent::assignMember($name, $value),
-            'segments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->segments = new \DeepLSDK\Collections\QualityEvaluation\Done\SegmentsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \DeepLSDK\DTOs\QualityEvaluation\Segment::class)) : parent::assignMember($name, $value),
+            'segments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->segments = new \DeepLSDK\Collections\QualityEvaluation\Done\SegmentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \DeepLSDK\DTOs\QualityEvaluation\Segment::class)) : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \DeepLSDK\Enums\QualityEvaluation\Done\StatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

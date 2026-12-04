@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Responses\Errors;
 
-final class Status400Variant2Response extends \Dmorenof\SdkRuntime\DTO
+final class Status400Variant2Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * More specific description of the error.

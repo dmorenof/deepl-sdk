@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\ConfiguredRules;
 
-final class VocabularyDTO extends \Dmorenof\SdkRuntime\DTO
+final class VocabularyDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Formatting options for Abbreviations

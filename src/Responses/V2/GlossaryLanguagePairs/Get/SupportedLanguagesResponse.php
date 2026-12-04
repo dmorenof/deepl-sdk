@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Responses\V2\GlossaryLanguagePairs\Get;
 
-final class SupportedLanguagesResponse extends \Dmorenof\SdkRuntime\DTO
+final class SupportedLanguagesResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'source_lang',

@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\CustomTag;
 /**
  * The response for admin custom tag usage statistics.
  */
-final class UsageReport extends \Dmorenof\SdkRuntime\DTO
+final class UsageReport extends \SDKGenerator\Runtime\DTO
 {
     public \DeepLSDK\DTOs\CustomTag\UsageReportData $custom_tag_usage_report;
 
