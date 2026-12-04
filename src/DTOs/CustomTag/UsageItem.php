@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\CustomTag;
 /**
  * Usage statistics for a specific custom tag.
  */
-final class UsageItem extends \Dmorenof\SdkRuntime\DTO
+final class UsageItem extends \SDKGenerator\Runtime\DTO
 {
     public \DeepLSDK\DTOs\CustomTag\Breakdown $breakdown;
     /**

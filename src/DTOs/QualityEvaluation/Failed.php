@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\QualityEvaluation;
 /**
  * Error
  */
-final class Failed extends \Dmorenof\SdkRuntime\DTO
+final class Failed extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'error',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\MultilingualGlossary;
 
-final class EntriesInformation extends \Dmorenof\SdkRuntime\DTO
+final class EntriesInformation extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The number of entries in the glossary.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Responses\Errors\V2\Write\Rephrase;
 
-final class RephraseStatus504Response extends \Dmorenof\SdkRuntime\OneOf
+final class RephraseStatus504Response extends \SDKGenerator\Runtime\OneOf
 {
     protected const array TYPES = [\DeepLSDK\DTOs\ErrorResponse::class, \DeepLSDK\DTOs\InfrastructureErrorResponse::class];
     protected const array SELECTOR = [

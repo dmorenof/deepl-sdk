@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\ConfiguredRules;
 
-final class AndTimesDTO extends \Dmorenof\SdkRuntime\DTO
+final class AndTimesDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Formatting options for Calendar Era

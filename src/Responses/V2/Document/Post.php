@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Responses\V2\Document;
 
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A unique ID assigned to the uploaded document and the translation process. Must be used when referring to this particular document in subsequent API requests.

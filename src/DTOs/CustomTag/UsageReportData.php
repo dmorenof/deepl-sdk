@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\CustomTag;
 /**
  * Contains the detailed custom tag usage statistics for the specified date range.
  */
-final class UsageReportData extends \Dmorenof\SdkRuntime\DTO
+final class UsageReportData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The aggregation method used.
@@ -43,7 +43,7 @@ final class UsageReportData extends \Dmorenof\SdkRuntime\DTO
             'end_date' => is_string($value) ? $this->end_date = $value : parent::assignMember($name, $value),
             'next_page' => $value === null || is_int($value) ? $this->next_page = $value : parent::assignMember($name, $value),
             'start_date' => is_string($value) ? $this->start_date = $value : parent::assignMember($name, $value),
-            'usage' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->usage = new \DeepLSDK\Collections\CustomTag\UsageReportData\UsageCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \DeepLSDK\DTOs\CustomTag\UsageItem::class)) : parent::assignMember($name, $value),
+            'usage' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->usage = new \DeepLSDK\Collections\CustomTag\UsageReportData\UsageCollection(\SDKGenerator\Runtime\Hydrator::models($value, \DeepLSDK\DTOs\CustomTag\UsageItem::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

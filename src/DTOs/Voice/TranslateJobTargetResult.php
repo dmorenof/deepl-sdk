@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\Voice;
 /**
  * The processing result for a single translation target.
  */
-final class TranslateJobTargetResult extends \Dmorenof\SdkRuntime\DTO
+final class TranslateJobTargetResult extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

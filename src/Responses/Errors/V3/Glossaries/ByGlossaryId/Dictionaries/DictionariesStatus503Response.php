@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Responses\Errors\V3\Glossaries\ByGlossaryId\Dictionaries;
 
-final class DictionariesStatus503Response extends \Dmorenof\SdkRuntime\OneOf
+final class DictionariesStatus503Response extends \SDKGenerator\Runtime\OneOf
 {
     protected const array TYPES = [\DeepLSDK\DTOs\ErrorResponse::class, \DeepLSDK\DTOs\InfrastructureErrorResponse::class];
     protected const array SELECTOR = [

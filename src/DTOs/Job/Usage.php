@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\Job;
 
-final class Usage extends \Dmorenof\SdkRuntime\DTO
+final class Usage extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Total storage used by this job in bytes, including source and output files.

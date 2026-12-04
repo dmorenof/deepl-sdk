@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\Style;
 
-final class RuleList extends \Dmorenof\SdkRuntime\DTO
+final class RuleList extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'creation_time',
@@ -50,7 +50,7 @@ final class RuleList extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'configured_rules' => $value instanceof \stdClass ? $this->configured_rules = new \DeepLSDK\DTOs\ConfiguredRules($value) : parent::assignMember($name, $value),
             'creation_time' => is_string($value) ? $this->creation_time = $value : parent::assignMember($name, $value),
-            'custom_instructions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->custom_instructions = new \DeepLSDK\Collections\Style\RuleList\CustomInstructionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \DeepLSDK\DTOs\CustomInstruction::class)) : parent::assignMember($name, $value),
+            'custom_instructions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->custom_instructions = new \DeepLSDK\Collections\Style\RuleList\CustomInstructionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \DeepLSDK\DTOs\CustomInstruction::class)) : parent::assignMember($name, $value),
             'language' => is_string($value) ? $this->language = \DeepLSDK\Enums\Style\RuleLanguage::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'style_id' => is_string($value) ? $this->style_id = $value : parent::assignMember($name, $value),

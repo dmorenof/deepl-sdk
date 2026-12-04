@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\TranslationMemory;
 /**
  * A source segment stored in a translation memory, with its translations.
  */
-final class Segment extends \Dmorenof\SdkRuntime\DTO
+final class Segment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'source_segment_id',
@@ -56,7 +56,7 @@ final class Segment extends \Dmorenof\SdkRuntime\DTO
             'last_used_time' => is_string($value) ? $this->last_used_time = $value : parent::assignMember($name, $value),
             'source_segment_id' => is_string($value) ? $this->source_segment_id = $value : parent::assignMember($name, $value),
             'source_text' => is_string($value) ? $this->source_text = $value : parent::assignMember($name, $value),
-            'targets' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->targets = new \DeepLSDK\Collections\TranslationMemory\Segment\TargetsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \DeepLSDK\DTOs\TranslationMemory\TargetSegment::class)) : parent::assignMember($name, $value),
+            'targets' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->targets = new \DeepLSDK\Collections\TranslationMemory\Segment\TargetsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \DeepLSDK\DTOs\TranslationMemory\TargetSegment::class)) : parent::assignMember($name, $value),
             'updated_time' => is_string($value) ? $this->updated_time = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

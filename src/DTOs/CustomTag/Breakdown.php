@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\CustomTag;
 /**
  * Breakdown of usage by category for a custom tag.
  */
-final class Breakdown extends \Dmorenof\SdkRuntime\DTO
+final class Breakdown extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Duration of speech-to-speech usage in minutes.

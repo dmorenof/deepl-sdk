@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Requests\V2\Admin\DeveloperKeys;
 
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     /**
      * API key label. The default value is `DeepL API Key`.

@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs;
 /**
  * The response for admin usage statistics.
  */
-final class AdminUsageReport extends \Dmorenof\SdkRuntime\DTO
+final class AdminUsageReport extends \SDKGenerator\Runtime\DTO
 {
     public \DeepLSDK\DTOs\AdminUsageReportData $usage_report;
 

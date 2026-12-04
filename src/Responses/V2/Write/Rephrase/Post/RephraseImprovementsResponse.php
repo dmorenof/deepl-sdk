@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Responses\V2\Write\Rephrase\Post;
 
-final class RephraseImprovementsResponse extends \Dmorenof\SdkRuntime\DTO
+final class RephraseImprovementsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The language detected in the source text.

@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs;
 /**
  * All enabled custom instructions for the style rule list
  */
-final class CustomInstruction extends \Dmorenof\SdkRuntime\DTO
+final class CustomInstruction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

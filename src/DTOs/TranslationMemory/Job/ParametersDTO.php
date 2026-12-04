@@ -8,7 +8,7 @@ namespace DeepLSDK\DTOs\TranslationMemory\Job;
  * The parameters the job was created with. Import jobs report `display_name`; export jobs report
  * `translation_memory_id`.
  */
-final class ParametersDTO extends \Dmorenof\SdkRuntime\DTO
+final class ParametersDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The name given to the translation memory the import creates.

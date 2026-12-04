@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DeleteParams\V3\SpokenTerms\BySpokenTermsId;
 
-final class TermLists extends \Dmorenof\SdkRuntime\DTO
+final class TermLists extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'lang',

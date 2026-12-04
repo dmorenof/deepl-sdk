@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\QualityEvaluation;
 
-final class Processing extends \Dmorenof\SdkRuntime\DTO
+final class Processing extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'job_id',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Responses\V2\Languages\Get;
 
-final class LanguagesResponse extends \Dmorenof\SdkRuntime\DTO
+final class LanguagesResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'language',

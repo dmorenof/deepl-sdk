@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\GetParams\V3\TranslationMemories\ByTranslationMemoryId;
 
-final class Segments extends \Dmorenof\SdkRuntime\DTO
+final class Segments extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs;
 /**
  * The API key.
  */
-final class ApiKey extends \Dmorenof\SdkRuntime\DTO
+final class ApiKey extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Timestamp when the key was created (ISO 8601 format)

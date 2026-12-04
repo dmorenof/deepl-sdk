@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\PostParams\V1\Jobs\Voice;
 
-final class Translate extends \Dmorenof\SdkRuntime\DTO
+final class Translate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs;
 
-final class TranslationMemory extends \Dmorenof\SdkRuntime\DTO
+final class TranslationMemory extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

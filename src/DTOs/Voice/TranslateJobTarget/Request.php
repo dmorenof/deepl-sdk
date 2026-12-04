@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\Voice\TranslateJobTarget;
 /**
  * A translation target specifying the desired output language and format.
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'language',

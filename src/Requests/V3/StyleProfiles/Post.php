@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Requests\V3\StyleProfiles;
 
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

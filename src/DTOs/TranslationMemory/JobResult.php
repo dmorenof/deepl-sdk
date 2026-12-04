@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\TranslationMemory;
 /**
  * The status of a translation memory job and, once it finishes, its output.
  */
-final class JobResult extends \Dmorenof\SdkRuntime\DTO
+final class JobResult extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

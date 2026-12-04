@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\QualityEvaluation;
 
-final class Segment extends \Dmorenof\SdkRuntime\DTO
+final class Segment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'errors',
@@ -57,8 +57,8 @@ final class Segment extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'applied_glossary_term_pairs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->applied_glossary_term_pairs = new \DeepLSDK\Collections\QualityEvaluation\Segment\TermPairsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \DeepLSDK\DTOs\QualityEvaluation\AppliedGlossaryTermPair::class)) : parent::assignMember($name, $value),
-            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \DeepLSDK\Collections\QualityEvaluation\Segment\ErrorsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \DeepLSDK\DTOs\QualityEvaluation\Issue::class)) : parent::assignMember($name, $value),
+            'applied_glossary_term_pairs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->applied_glossary_term_pairs = new \DeepLSDK\Collections\QualityEvaluation\Segment\TermPairsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \DeepLSDK\DTOs\QualityEvaluation\AppliedGlossaryTermPair::class)) : parent::assignMember($name, $value),
+            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \DeepLSDK\Collections\QualityEvaluation\Segment\ErrorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \DeepLSDK\DTOs\QualityEvaluation\Issue::class)) : parent::assignMember($name, $value),
             'segment_index' => is_int($value) ? $this->segment_index = $value : parent::assignMember($name, $value),
             'segment_score' => is_float($value) ? $this->segment_score = $value : parent::assignMember($name, $value),
             'source' => is_string($value) ? $this->source = $value : parent::assignMember($name, $value),

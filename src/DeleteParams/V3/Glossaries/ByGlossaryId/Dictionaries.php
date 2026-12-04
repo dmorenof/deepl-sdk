@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DeleteParams\V3\Glossaries\ByGlossaryId;
 
-final class Dictionaries extends \Dmorenof\SdkRuntime\DTO
+final class Dictionaries extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'source_lang',

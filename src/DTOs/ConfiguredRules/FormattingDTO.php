@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\ConfiguredRules;
 
-final class FormattingDTO extends \Dmorenof\SdkRuntime\DTO
+final class FormattingDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Formatting options for Email Address Format

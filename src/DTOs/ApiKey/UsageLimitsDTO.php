@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\ApiKey;
 /**
  * Usage limits for the API key.
  */
-final class UsageLimitsDTO extends \Dmorenof\SdkRuntime\DTO
+final class UsageLimitsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Restricts the number of total characters (across text translation, document translation, and text improvement) that can be consumed by an API key in a one-month usage period.

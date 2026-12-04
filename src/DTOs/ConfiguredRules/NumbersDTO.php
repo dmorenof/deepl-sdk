@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\ConfiguredRules;
 
-final class NumbersDTO extends \Dmorenof\SdkRuntime\DTO
+final class NumbersDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Formatting options for Approximate Numbers

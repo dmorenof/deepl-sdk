@@ -8,7 +8,7 @@ namespace DeepLSDK\DTOs\TranslationMemory;
  * The state of a translation memory import or export job. Fields that do not apply to the job's
  * `operation` are omitted.
  */
-final class Job extends \Dmorenof\SdkRuntime\DTO
+final class Job extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'creation_time',
@@ -70,7 +70,7 @@ final class Job extends \Dmorenof\SdkRuntime\DTO
             'job_id' => is_string($value) ? $this->job_id = $value : parent::assignMember($name, $value),
             'operation' => is_string($value) ? $this->operation = \DeepLSDK\Enums\TranslationMemory\Job\OperationEnum::from($value) : parent::assignMember($name, $value),
             'product' => is_string($value) ? $this->product = $value : parent::assignMember($name, $value),
-            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \DeepLSDK\Collections\TranslationMemory\Job\ResultsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \DeepLSDK\DTOs\TranslationMemory\JobResult::class)) : parent::assignMember($name, $value),
+            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \DeepLSDK\Collections\TranslationMemory\Job\ResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \DeepLSDK\DTOs\TranslationMemory\JobResult::class)) : parent::assignMember($name, $value),
             'updated_time' => is_string($value) ? $this->updated_time = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

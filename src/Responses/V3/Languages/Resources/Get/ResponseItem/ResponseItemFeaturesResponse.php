@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\Responses\V3\Languages\Resources\Get\ResponseItem;
 
-final class ResponseItemFeaturesResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResponseItemFeaturesResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

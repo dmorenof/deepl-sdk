@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\GetParams\V1\Jobs\Voice\Translate;
 
-final class ByJobId extends \Dmorenof\SdkRuntime\DTO
+final class ByJobId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

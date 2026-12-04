@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs;
 /**
  * Breakdown of character usage by category.
  */
-final class UsageBreakdown extends \Dmorenof\SdkRuntime\DTO
+final class UsageBreakdown extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Number of characters used for document translation.

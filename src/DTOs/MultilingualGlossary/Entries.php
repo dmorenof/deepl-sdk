@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs\MultilingualGlossary;
 
-final class Entries extends \Dmorenof\SdkRuntime\DTO
+final class Entries extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The entries of the glossary. The entries have to be specified in the format provided by the `entries_format` parameter.

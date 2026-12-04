@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\GetParams\V3\Glossaries\ByGlossaryId;
 
-final class Entries extends \Dmorenof\SdkRuntime\DTO
+final class Entries extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'source_lang',

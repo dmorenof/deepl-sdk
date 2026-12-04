@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\PathParams\V3\StyleRules\ByStyleId\CustomInstructions;
 
-final class ByInstructionId extends \Dmorenof\SdkRuntime\DTO
+final class ByInstructionId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'instruction_id',

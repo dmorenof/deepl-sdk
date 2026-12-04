@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs;
 
-final class DocumentTranslationError extends \Dmorenof\SdkRuntime\DTO
+final class DocumentTranslationError extends \SDKGenerator\Runtime\DTO
 {
     /**
      * detailed error message

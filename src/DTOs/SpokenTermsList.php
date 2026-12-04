@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs;
 
-final class SpokenTermsList extends \Dmorenof\SdkRuntime\DTO
+final class SpokenTermsList extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Number of terms in this list.

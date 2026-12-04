@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\TranslationMemory\JobResult;
 /**
  * Extra context for states that need you to act. Present only when there is something to do.
  */
-final class StatusMetadataDTO extends \Dmorenof\SdkRuntime\DTO
+final class StatusMetadataDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * What the job is waiting for.

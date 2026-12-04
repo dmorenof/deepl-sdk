@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DeepLSDK\DTOs;
 
-final class PutSpokenTermsListParameters extends \Dmorenof\SdkRuntime\DTO
+final class PutSpokenTermsListParameters extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'entries',

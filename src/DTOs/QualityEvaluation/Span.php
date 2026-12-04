@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\QualityEvaluation;
 /**
  * A half-open `[start, end)` range of Unicode code points within a segment's source or target text. See [Span ranges](/api-reference/quality-evaluations/poll#span-ranges).
  */
-final class Span extends \Dmorenof\SdkRuntime\DTO
+final class Span extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end',

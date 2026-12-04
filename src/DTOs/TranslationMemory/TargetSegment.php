@@ -7,7 +7,7 @@ namespace DeepLSDK\DTOs\TranslationMemory;
 /**
  * A translation of a source segment in one target language.
  */
-final class TargetSegment extends \Dmorenof\SdkRuntime\DTO
+final class TargetSegment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'target_language',
